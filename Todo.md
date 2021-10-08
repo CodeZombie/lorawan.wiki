@@ -18,6 +18,8 @@
 5. Figure out the maximum theoretical distance and place nodes out there.
 6. Optimize the algorithm so it mutates downward and starts with a more widely-distributed set of random params.
 7. Eventually the GA should end and stop requiring downlink ACKs after n generations.
+8. Inside the Population, there should never be two of the exact same individuals. This should encourage a lot more variation in testing.
+9. Individuals should be aware of their success across generations. Perhaps the best-4 are stored somewhere else in memory and every success is counted up.
 	
 ## Low priority things to try:
 1. See about getting listen-before-transmit on uplink and downlink transmissions if its not already a thing. 
