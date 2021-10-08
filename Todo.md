@@ -1,34 +1,26 @@
-Graphs we want to generate:
-	<All Node Average> Packet Failuire (how many times a retransmission is necessary) rate vs time
-	<All Node Average> TX energy consumption rate vs time
-	Packet-retry-rate (def. 8) vs energy consumption (run a whole month-long test for each packet-retry-rate and see how it affects the energy consumption)
-	Population Size vs Energy Consumption
-	Population Size vs Energy Consumption
-	Mutation Rate vs Energy Consumption
-	Crossover Rate/parent preference vs Energy Consumption
-	max-generations VS Energy Consumption.
-	lost-packet-because-interference VS time.
-	Average fitness VS time.
+## Graphs we want to generate:
+1. <All Node Average> Packet Failuire (how many times a retransmission is necessary) rate vs time
+2. <All Node Average> TX energy consumption rate vs time
+3. Packet-retry-rate (def. 8) vs energy consumption (run a whole month-long test for each packet-retry-rate and see how it affects the energy consumption)
+4. Population Size vs Energy Consumption
+5. Population Size vs Energy Consumption
+6. Mutation Rate vs Energy Consumption
+7. Crossover Rate/parent preference vs Energy Consumption
+8. max-generations VS Energy Consumption.
+9. lost-packet-because-interference VS time.
+10. Average fitness VS time.
 
-
-things to do:
-
-	!!!!!! Do NOT cut out all individuals where `succesful == 0`. This is limiting how close the next generation can get to the perfect values.
-	!!!!!! We should try to work Success into the fitness function so that a failed individual can replicate and help push the values lower.
+## things to do:
+1. !!!!!! Do NOT cut out all individuals where `succesful == 0`. This is limiting how close the next generation can get to the perfect values.
+2. !!!!!! We should try to work Success into the fitness function so that a failed individual can replicate and help push the values lower.
+3. Setup the Periodic Sender so we can configure the min-max time from the SimFile itself.
+4. implement buildings.
+5. Figure out the maximum theoretical distance and place nodes out there.
+6. Optimize the algorithm so it mutates downward and starts with a more widely-distributed set of random params.
+7. Eventually the GA should end and stop requiring downlink ACKs after n generations.
 	
-	Setup the Periodic Sender so we can configure the min-max time from the SimFile itself.
-	implement buildings.
-	Figure out the maximum theoretical distance and place nodes out there.
-	Optimize the algorithm so it 
-		mutates downward.
-		Starts with a more widely-distributed set of random params.
-		
-	Eventually the GA should end and stop requiring downlink ACKs after n generations.
+## Low priority things to try:
+1. See about getting listen-before-transmit on uplink and downlink transmissions if its not already a thing. 
 	
-Low priority things to try:
-	See about getting listen-before-transmit on uplink and downlink transmissions if its not already a thing. 
-	
-	
-	
-Notes:
-	end-device-lorawan-mac.cc already includes a trace for txPower. Ensure this value is still valid.
+## Notes:
+1. end-device-lorawan-mac.cc already includes a trace for txPower. Ensure this value is still valid.
