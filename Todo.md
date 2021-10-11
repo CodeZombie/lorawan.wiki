@@ -1,5 +1,13 @@
+## Metrics:
+1. Total Transmissions 
+2. Acknowledged Transmissions
+3. Goodput (Acknowledged Transmissions / Total Transmissions)
+4. Transmission Power Consumption
+5. Re-transmission Rate (The number of re transmissions required for an ACK (per packet))
+6. Distance from Gateway
+
 ## Graphs we want to generate:
-1. <All Node Average> Packet Failuire (how many times a retransmission is necessary) rate vs time
+1. <All Node Average> Packet Failure (how many times a re transmission is necessary) rate vs time
 2. <All Node Average> TX energy consumption rate vs time
 3. Packet-retry-rate (def. 8) vs energy consumption (run a whole month-long test for each packet-retry-rate and see how it affects the energy consumption)
 4. Population Size vs Energy Consumption
@@ -9,6 +17,7 @@
 8. max-generations VS Energy Consumption.
 9. lost-packet-because-interference VS time.
 10. Average fitness VS time.
+11. Distance from gateway VS throughput.
 
 ## things to do:
 1. !!!!!! Do NOT cut out all individuals where `succesful == 0`. This is limiting how close the next generation can get to the perfect values.
