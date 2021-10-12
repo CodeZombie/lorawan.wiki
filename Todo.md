@@ -1,4 +1,13 @@
-## Metrics:
+## Parameters:
+1. ADR Method (Avg Min Max)
+2. ADR HistoryRange
+3. Random path loss
+4. # of nodes in network
+5. # of gateways in network
+6. GA population size
+7. GA Mutation Rate
+
+## Measurements:
 1. Total Transmissions 
 2. Acknowledged Transmissions
 3. Goodput (Acknowledged Transmissions / Total Transmissions)
