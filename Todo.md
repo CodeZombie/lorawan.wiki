@@ -36,3 +36,4 @@
 	
 ## Notes:
 1. end-device-lorawan-mac.cc already includes a trace for txPower. Ensure this value is still valid.
+2. ADR seems inconsistent and perhaps even useless if the Random Loss Propagation Model is set too high. At around 10 ADR really takes a beating and even the most rudimentary GA seems to beat it.
