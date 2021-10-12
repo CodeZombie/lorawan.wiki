@@ -37,3 +37,5 @@
 ## Notes:
 1. end-device-lorawan-mac.cc already includes a trace for txPower. Ensure this value is still valid.
 2. ADR seems inconsistent and perhaps even useless if the Random Loss Propagation Model is set too high. At around 10 ADR really takes a beating and even the most rudimentary GA seems to beat it.
+3. At RandomLoss = 5 the ADR based algorithm beats the hell out of the GA one. The GA algorithm fails to even optimize and just makes things worse over time. The algorithm needs to be fixed so it no longer does this.
+4. !!!! According to the PERvsTIME graphs, there seems to be some optimization already happening at the end-node mac layer. It reduces PER very quickly at the start regardless of which MAC algorithm I choose. Figure out why this is happening and control for it.
