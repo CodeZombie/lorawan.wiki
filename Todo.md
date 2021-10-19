@@ -1,11 +1,11 @@
 ## Parameters:
 1. ADR Method (Avg Min Max)
-2. ADR HistoryRange
-3. Random path loss
-4. number of nodes in network
-5. number of gateways in network
-6. GA population size
-7. GA Mutation Rate
+2. ADR HistoryRange ( 1 - 20 )
+3. Random path loss (0 - 10 )
+4. number of nodes in network (1 - 1024)
+5. number of gateways in network ( 1 - n )
+6. GA population size ( 4 - 16 )
+7. GA Mutation Rate ( 0 - 1 )
 
 ## Measurements:
 1. Total Transmissions 
