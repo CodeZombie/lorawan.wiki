@@ -14,7 +14,7 @@
 4. Transmission Power Consumption
 5. Re-transmission Rate (The number of re transmissions required for an ACK (per packet))
 6. Distance from Gateway
-7. ~~LocalAverage Packet Error Rage (AKA the PER of the last ~8 transmissions or so.)~~
+7. LocalAverage Packet Error Rage (AKA the PER of the last ~8 transmissions or so.)
 
 ## Graphs we want to generate:
 1. <All Node Average> Packet Failure (how many times a re transmission is necessary) rate vs time
