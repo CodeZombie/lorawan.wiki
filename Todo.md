@@ -30,16 +30,11 @@
 11. Distance from gateway VS throughput.
 
 ## things to do:
-1. !!!!!! Do NOT cut out all individuals where `succesful == 0`. This is limiting how close the next generation can get to the perfect values.
-2. !!!!!! We should try to work Success into the fitness function so that a failed individual can replicate and help push the values lower.
-3. Setup the Periodic Sender so we can configure the min-max time from the SimFile itself.
-4. implement buildings.
-5. Figure out the maximum theoretical distance and place nodes out there.
-6. Optimize the algorithm so it mutates downward and starts with a more widely-distributed set of random params.
-7. Eventually the GA should end and stop requiring downlink ACKs after n generations.
-8. Inside the Population, there should never be two of the exact same individuals. This should encourage a lot more variation in testing.
-9. Individuals should be aware of their success across generations. Perhaps the best-4 are stored somewhere else in memory and every success is counted up.
-10. Place the GA individual class into its own file.
+1. Setup the Periodic Sender so we can configure the min-max time from the SimFile itself.
+2. implement buildings.
+3. Optimize the algorithm so it mutates downward and starts with a more widely-distributed set of random params.
+4. Inside the Population, there should never be two of the exact same individuals. This should encourage a lot more variation in testing.
+5. Maybe reduce the pop size over time? Each generation -> Pop size -= 1;
 	
 ## Low priority things to try:
 1. See about getting listen-before-transmit on uplink and downlink transmissions if its not already a thing. 
