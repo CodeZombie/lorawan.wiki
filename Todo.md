@@ -30,12 +30,9 @@
 11. Distance from gateway VS throughput.
 
 ## things to do:
-1. Setup the Periodic Sender so we can configure the min-max time from the SimFile itself.
+1. Modify the Periodic Signal Sender so we can control the send interval via CMD
 2. implement buildings.
-3. Optimize the algorithm so it mutates downward and starts with a more widely-distributed set of random params.
-6. Modify the crossover method to create TWO children.
-7. Add the ability to have multi-point crossover-ing.
-8. Implement "Crossover rate" conceptually in the TPS and link it to CMD
+3. Implement "Crossover rate" conceptually in the TPS and link it to CMD
 
 	
 ## Low priority things to try:
