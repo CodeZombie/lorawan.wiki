@@ -35,6 +35,7 @@
 3. Optimize the algorithm so it mutates downward and starts with a more widely-distributed set of random params.
 6. Modify the crossover method to create TWO children.
 7. Add the ability to have multi-point crossover-ing.
+8. Implement "Crossover rate" conceptually in the TPS and link it to CMD
 
 	
 ## Low priority things to try:
