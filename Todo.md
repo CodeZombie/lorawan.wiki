@@ -33,11 +33,8 @@
 1. Setup the Periodic Sender so we can configure the min-max time from the SimFile itself.
 2. implement buildings.
 3. Optimize the algorithm so it mutates downward and starts with a more widely-distributed set of random params.
-4. Inside the Population, there should never be two of the exact same individuals. This should encourage a lot more variation in testing.
-5. Maybe reduce the pop size over time? Each generation -> Pop size -= 1;
 6. Modify the crossover method to create TWO children.
 7. Add the ability to have multi-point crossover-ing.
-
 
 	
 ## Low priority things to try:
