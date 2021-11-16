@@ -51,6 +51,7 @@
 1. Ensure tables are facing the right direction. A table with lots of columns should probably be rotated and turned into a lot of rows.
 2. Ensure variable names are consistent across the entire paper.
 3. Don't refer to people as "researchers" use "<last name> et al."
+4. Use "R_B" for Datarate (aka bitrate), use "B" for bandwidth.
 
 ## Introduction
 0. Make sure this section is bulletproof - it'll be the most heavily scrutinized.
