@@ -54,7 +54,7 @@
 ## Introduction
 0. :trident: Make sure this section is bulletproof - it'll be the most heavily scrutinized.
 1. :trident: Go through it again and ensure there is no future-tense language.
-2. :bangbang: Add the ""Topology"" graph, giving a high level overview of how LoRa works so anyone unfamiliar with the tech can get a basic understanding.
+2. :bangbang: **Add the ""Topology"" graph, giving a high level overview of how LoRa works so anyone unfamiliar with the tech can get a basic understanding.**
 3. :curly_loop: Do we have an Organization of Thesis section? If not, you need that.
 
 ## Literature Review
@@ -81,6 +81,7 @@
 2. :trident: Scenario parameter tables should be placed at the beginning of the sections, not in the middle.
 3. :curly_loop: WAY more data in the Simulation Environment table. Put things like path loss, etc etc etc. Any data you have, throw it in there. The idea is that someone who wanted to reproduce this would have a good starting point by reading this table.
 4. :bangbang: Add the remaining sections of data.
+5. :bangbang: Have a section on individual-node performance. How good is it at different distances for a single node? Put this first before any network-wide analysis. We can use these single-node sections to show how TPSs are optimized and actually show parameters and stuff.
 
 ## Conclusion
 1. :bangbang: Write the conclusion chapter.
