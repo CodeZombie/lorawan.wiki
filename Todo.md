@@ -44,3 +44,28 @@
 3. At RandomLoss = 5 the ADR based algorithm beats the hell out of the GA one. The GA algorithm fails to even optimize and just makes things worse over time. The algorithm needs to be fixed so it no longer does this.
 4. !!!! According to the PERvsTIME graphs, there seems to be some optimization already happening at the end-node mac layer. It reduces PER very quickly at the start regardless of which MAC algorithm I choose. Figure out why this is happening and control for it.
 5. At really high distances (6500+), nodes are able to communicate with the gateway, but can't receive an ACK. This seems to be a physical limitation and not an error in the MAC layer. No approach seems to fix this (ADR, GA, fixed-tx-settings) Just don't have your network be that physically large during testing. 
+
+# PAPER
+
+## General
+1. Ensure tables are facing the right direction. A table with lots of columns should probably be rotated and turned into a lot of rows.
+
+## Introduction
+1. Go through it again and ensure there is no future-tense language.
+2. Add the ""Topology"" graph, giving a high level overview of how LoRa works so anyone unfamiliar with the tech can get a basic understanding.
+
+## Literature Review
+1. Add info about Carrier Sensing and what's been done on that front in LoRa. Is it a feature already in any implementation of LoRaWAN?
+2. Add a section on ADR - how it works ? I think we might already have this.
+3. Add a section on Confirmed/unconfirmed traffic
+4. Add a visualization of the MAC packet structure in the ADR section as well as in the CONFIRMED/UNCONFIRMED TRAFFIC section.
+
+## Methodology
+1. Mention packet size for each uplink in a table somewhere.
+2. Discuss how energy is calculated in NS-3.
+3. Discuss how PRR is calculated too.
+
+## Findings
+1. Use the word "Scenario" to describe different simulation runs. Show their parameters.]
+2. Scenario parameter tables should be placed at the beginning of the sections, not in the middle.
+3. WAY more data in the Simulation Environment table. Put things like path loss, etc etc etc. Any data you have, throw it in there. The idea is that someone who wanted to reproduce this would have a good starting point by reading this table.
