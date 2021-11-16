@@ -62,7 +62,7 @@
 2. :curly_loop: Add a section on ADR - how it works ? I think we might already have this.
 3. :curly_loop: Add a section on Confirmed/unconfirmed traffic
 4. :bangbang: Add a visualization of the MAC packet structure in the ADR section as well as in the CONFIRMED/UNCONFIRMED TRAFFIC section.
-5. :bangbang: A description of the current ADR method implemented in NS-3. This method is, from what I can tell, very standard. Find references to this in other literature.
+5. :bangbang: **A description of the current ADR method implemented in NS-3. This method is, from what I can tell, very standard. Find references to this in other literature.**
 6. :curly_loop: Add things from the actual Semtech LoRa spec to the lit review. 
 
 ## Methodology
