@@ -51,6 +51,7 @@
 1. Ensure tables are facing the right direction. A table with lots of columns should probably be rotated and turned into a lot of rows.
 
 ## Introduction
+0. Make sure this section is bulletproof - it'll be the most heavily scrutinized.
 1. Go through it again and ensure there is no future-tense language.
 2. Add the ""Topology"" graph, giving a high level overview of how LoRa works so anyone unfamiliar with the tech can get a basic understanding.
 
@@ -59,6 +60,8 @@
 2. Add a section on ADR - how it works ? I think we might already have this.
 3. Add a section on Confirmed/unconfirmed traffic
 4. Add a visualization of the MAC packet structure in the ADR section as well as in the CONFIRMED/UNCONFIRMED TRAFFIC section.
+5. A description of the current ADR method implemented in NS-3. This method is, from what I can tell, very standard. Find references to this in other literature.
+6. Add things from the actual Semtech LoRa spec to the lit review. 
 
 ## Methodology
 1. Mention packet size for each uplink in a table somewhere.
