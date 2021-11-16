@@ -59,7 +59,7 @@
 
 ## Literature Review
 1. :curly_loop: Add info about Carrier Sensing and what's been done on that front in LoRa. Is it a feature already in any implementation of LoRaWAN?
-2. :curly_loop: Add a section on ADR - how it works ? I think we might already have this.
+2. :curly_loop: **Add a section on ADR - how it works ? I think we might already have this.**
 3. :curly_loop: Add a section on Confirmed/unconfirmed traffic
 4. :bangbang: Add a visualization of the MAC packet structure in the ADR section as well as in the CONFIRMED/UNCONFIRMED TRAFFIC section.
 5. :bangbang: **A description of the current ADR method implemented in NS-3. This method is, from what I can tell, very standard. Find references to this in other literature.**
@@ -68,8 +68,8 @@
 ## Methodology
 0. :bangbang: **The intro of the methodology should focus on how we're going to confirm the thesis statement. Talk about what you're about to do in respect to this. Then talk about the organization of the methodology section.(Aka a "story" of what you're going to do, so the reader knows what they're about to start reading). Really go hard on explaining what's up - as if the reader has no idea what your plan is so far (Im making a GA based optimizer, high level how it works, what i want it to do, etc).**
 1. :bangbang: **Mention packet size for each uplink in a table somewhere.**
-2. :bangbang: Discuss how we're collecting energy data. We talked about the calculation in the Lit review, but we need to mention how we're calculating it in NS3 and collating the data.
-3. :bangbang: Same as above, but with PRR. 
+2. :bangbang: **Discuss how we're collecting energy data. We talked about the calculation in the Lit review, but we need to mention how we're calculating it in NS3 and collating the data.**
+3. :bangbang: **Same as above, but with PRR. **
 4. :bangbang: Add a section on what kind of outputs we're expecting. Use charts or whatever. Right now its a big list and it sucks. It should probably be at the end with the other Data Collection section(s)
 5. :bangbang: **Is the fitness function even described anywhere? It needs to be laid out**
 6. :bangbang: **The rest of the genetic algorithm needs to be laid out here as well - Crossover, mutation, selection - with graphs and everything - This chapter should have its own sections for each of these, with an introduction chapter as well which describes the overall idea of what a GA is.**
