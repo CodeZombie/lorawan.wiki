@@ -49,7 +49,7 @@
 5. :trident: Use "E" for energy consumption. Voltage is V and current is I.
 6. :trident: Increase the size of the text in your graphs! Use more "..."s to simplify your graphs.
 7. :trident: Add more descriptions to your graphs so someone can just jump to the diagram and know what it is without necessarily having to read the surrounding paragraphs. 
-8. Go through the example thesis paper and other notes on Slate and take notes on what he did that you didn't. And then do them.
+8. :bangbang: Go through the example thesis paper and other notes on Slate and take notes on what he did that you didn't. And then do them.
 
 ## Introduction
 0. :trident: Make sure this section is bulletproof - it'll be the most heavily scrutinized.
