@@ -69,14 +69,16 @@
 6. Add things from the actual Semtech LoRa spec to the lit review. 
 
 ## Methodology
+0. The intro of the methodology should focus on how we're going to confirm the thesis statement. Talk about what you're about to do in respect to this.
+Then talk about the organization of the methodology section.(Aka a "story" of what you're going to do, so the reader knows what they're about to start reading). Really go hard on explaining whats up - as if the reader has no idea what your plan is so far (Im making a GA based optimizer, high level how it works, what i want it to do, etc).
 1. Mention packet size for each uplink in a table somewhere.
 2. Discuss how energy is calculated in NS-3.
 3. Discuss how PRR is calculated too.
 4. Is the fitness function even described anywhere? It needs to be laid out
 5. The rest of the genetic algorithm needs to be laid out here as well - Crossover, mutation, selection - with graphs and everything - This chapter should have its own sections for each of these, with an introduction chapter as well which describes the overall idea of what a GA is.
-
+6. 
 
 ## Findings
-1. Use the word "Scenario" to describe different simulation runs. Show their parameters.]
+1. Use the word "Scenario" to describe different simulation runs. Show their parameters.
 2. Scenario parameter tables should be placed at the beginning of the sections, not in the middle.
 3. WAY more data in the Simulation Environment table. Put things like path loss, etc etc etc. Any data you have, throw it in there. The idea is that someone who wanted to reproduce this would have a good starting point by reading this table.
