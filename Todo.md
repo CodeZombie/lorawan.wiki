@@ -77,6 +77,7 @@
 7. :bangbang: **Instead of talking about Discrete-Event Simulation first, mention the Deployment Scenario first. "In this topology, I will implement my algorithm" give a high level approach of your research method. -> then show your simulation topology (not map) diagram, reminding the user of how LoRa is laid out, but say "im going to be focusing on modifying _this_ section of the LORa stack" and point to the MAC layer.**
 8. :curly_loop: **The genetic algorithm is based on Data. You must present how many possible combinations of TPSs there are. Maybe in the TPS description section, have a chart or a table or something describing how many possible combos there are. For each parameter (say, SF), you must give not only the range of data, but the steps as well. There are 6 discrete SFs available, but this has to be described.**
 9. :bangbang: Go through the whole chapter and make sure paragraphs and sentences flow - fix grammar, fix phrasing. Add citations where you can.
+10. ‼️ Describe the genetic algorithm approach used to discover the optimal results for the GAO.
 
 ## Findings
 1. :trident: Use the word "Scenario" to describe different simulation runs. Show their parameters.
@@ -84,6 +85,7 @@
 3. :curly_loop: WAY more data in the Simulation Environment table. Put things like path loss, etc etc etc. Any data you have, throw it in there. The idea is that someone who wanted to reproduce this would have a good starting point by reading this table.
 4. :bangbang: Add the remaining sections of data.
 5. :bangbang: Have a section on individual-node performance. How good is it at different distances for a single node? Put this first before any network-wide analysis. We can use these single-node sections to show how TPSs are optimized and actually show parameters and stuff.
+6. ‼️ Run some kind of meta-analysis to get some metadata about runs. Perhaps run a bunch of runs where you increase Node Count and see how much that affects change in PER/Energy consumption between GAO and ADR.
 
 ## Conclusion
 1. :bangbang: Write the conclusion chapter.
