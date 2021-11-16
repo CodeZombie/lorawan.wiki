@@ -49,11 +49,13 @@
 
 ## General
 1. Ensure tables are facing the right direction. A table with lots of columns should probably be rotated and turned into a lot of rows.
+2. Ensure variable names are consistent across the entire paper.
 
 ## Introduction
 0. Make sure this section is bulletproof - it'll be the most heavily scrutinized.
 1. Go through it again and ensure there is no future-tense language.
 2. Add the ""Topology"" graph, giving a high level overview of how LoRa works so anyone unfamiliar with the tech can get a basic understanding.
+3. Do we have an Organization of Thesis section? If not, you need that.
 
 ## Literature Review
 1. Add info about Carrier Sensing and what's been done on that front in LoRa. Is it a feature already in any implementation of LoRaWAN?
@@ -67,6 +69,9 @@
 1. Mention packet size for each uplink in a table somewhere.
 2. Discuss how energy is calculated in NS-3.
 3. Discuss how PRR is calculated too.
+4. Is the fitness function even described anywhere? It needs to be laid out
+5. The rest of the genetic algorithm needs to be laid out here as well - Crossover, mutation, selection - with graphs and everything - This chapter should have its own sections for each of these, with an introduction chapter as well which describes the overall idea of what a GA is.
+
 
 ## Findings
 1. Use the word "Scenario" to describe different simulation runs. Show their parameters.]
