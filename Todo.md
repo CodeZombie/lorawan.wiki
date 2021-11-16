@@ -42,11 +42,12 @@
 :trident: = Cosmetic improvements.
 
 ## General
+0 🔱 Ensure Definitions which have short-hand are all styled consistently and look correct. Add more definitions if need be?
 1. :trident: Ensure tables are facing the right direction. A table with lots of columns should probably be rotated and turned into a lot of rows.
 2. :trident: Ensure variable names are consistent across the entire paper.
-3. :trident: Don't refer to people as "researchers" use "<last name> et al."
-4. :trident: Use "R_B" for Datarate (aka bitrate), use "B" for bandwidth.
-5. :trident: Use "E" for energy consumption. Voltage is V and current is I.
+3. :trident: **Don't refer to people as "researchers" use "<last name> et al."**
+4. :trident: **Use "R_B" for Datarate (aka bitrate), use "B" for bandwidth.**
+5. :trident: **Use "E" for energy consumption. Voltage is V and current is I.**
 6. :trident: Increase the size of the text in your graphs! Use more "..."s to simplify your graphs.
 7. :trident: Add more descriptions to your graphs so someone can just jump to the diagram and know what it is without necessarily having to read the surrounding paragraphs. 
 8. :bangbang: Go through the example thesis paper and other notes on Slate and take notes on what he did that you didn't. And then do them.
