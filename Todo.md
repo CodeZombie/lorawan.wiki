@@ -76,7 +76,7 @@ Then talk about the organization of the methodology section.(Aka a "story" of wh
 3. Discuss how PRR is calculated too.
 4. Is the fitness function even described anywhere? It needs to be laid out
 5. The rest of the genetic algorithm needs to be laid out here as well - Crossover, mutation, selection - with graphs and everything - This chapter should have its own sections for each of these, with an introduction chapter as well which describes the overall idea of what a GA is.
-6. 
+6. Instead of talking about Discrete-Event Simulation first, mention the Deployment Scenario first. "In this topology, I will implement my algorithm" give a high level approach of your research method. -> then show your simulation topology (not map) diagram, reminding the user of how LoRa is laid out, but say "im going to be focusing on modifying _this_ section of the LORa stack" and point to the MAC layer.
 
 ## Findings
 1. Use the word "Scenario" to describe different simulation runs. Show their parameters.
