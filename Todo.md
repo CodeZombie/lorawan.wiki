@@ -66,7 +66,7 @@
 6. :curly_loop: Add things from the actual Semtech LoRa spec to the lit review. 
 
 ## Methodology
-0. :bangbang: The intro of the methodology should focus on how we're going to confirm the thesis statement. Talk about what you're about to do in respect to this. Then talk about the organization of the methodology section.(Aka a "story" of what you're going to do, so the reader knows what they're about to start reading). Really go hard on explaining what's up - as if the reader has no idea what your plan is so far (Im making a GA based optimizer, high level how it works, what i want it to do, etc).
+0. :bangbang: **The intro of the methodology should focus on how we're going to confirm the thesis statement. Talk about what you're about to do in respect to this. Then talk about the organization of the methodology section.(Aka a "story" of what you're going to do, so the reader knows what they're about to start reading). Really go hard on explaining what's up - as if the reader has no idea what your plan is so far (Im making a GA based optimizer, high level how it works, what i want it to do, etc).**
 1. :bangbang: Mention packet size for each uplink in a table somewhere.
 2. :bangbang: Discuss how we're collecting energy data. We talked about the calculation in the Lit review, but we need to mention how we're calculating it in NS3 and collating the data.
 3. :bangbang: Same as above, but with PRR. 
@@ -75,6 +75,7 @@
 6. :bangbang: The rest of the genetic algorithm needs to be laid out here as well - Crossover, mutation, selection - with graphs and everything - This chapter should have its own sections for each of these, with an introduction chapter as well which describes the overall idea of what a GA is.
 7. :bangbang: Instead of talking about Discrete-Event Simulation first, mention the Deployment Scenario first. "In this topology, I will implement my algorithm" give a high level approach of your research method. -> then show your simulation topology (not map) diagram, reminding the user of how LoRa is laid out, but say "im going to be focusing on modifying _this_ section of the LORa stack" and point to the MAC layer.
 8. :curly_loop: The genetic algorithm is based on Data. You must present how many possible combinations of TPSs there are. Maybe in the TPS description section, have a chart or a table or something describing how many possible combos there are. For each parameter (say, SF), you must give not only the range of data, but the steps as well. There are 6 discrete SFs available, but this has to be described.
+9. :bangbang: Go through the whole chapter and make sure paragraphs and sentences flow - fix grammar, fix phrasing. Add citations where you can.
 
 ## Findings
 1. :trident: Use the word "Scenario" to describe different simulation runs. Show their parameters.
