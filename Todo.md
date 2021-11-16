@@ -52,6 +52,7 @@
 2. Ensure variable names are consistent across the entire paper.
 3. Don't refer to people as "researchers" use "<last name> et al."
 4. Use "R_B" for Datarate (aka bitrate), use "B" for bandwidth.
+5. Use "E" for energy consumption. Voltage is V and current is I.
 
 ## Introduction
 0. Make sure this section is bulletproof - it'll be the most heavily scrutinized.
