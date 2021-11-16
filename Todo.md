@@ -53,6 +53,9 @@
 3. Don't refer to people as "researchers" use "<last name> et al."
 4. Use "R_B" for Datarate (aka bitrate), use "B" for bandwidth.
 5. Use "E" for energy consumption. Voltage is V and current is I.
+6. Increase the size of the text in your graphs! Use more "..."s to simplify your graphs.
+7. Add more descriptions to your graphs so someone can just jump to the diagram and know what it is without necessarily having to read the surrounding paragraphs. 
+
 
 ## Introduction
 0. Make sure this section is bulletproof - it'll be the most heavily scrutinized.
@@ -77,6 +80,8 @@ Then talk about the organization of the methodology section.(Aka a "story" of wh
 4. Is the fitness function even described anywhere? It needs to be laid out
 5. The rest of the genetic algorithm needs to be laid out here as well - Crossover, mutation, selection - with graphs and everything - This chapter should have its own sections for each of these, with an introduction chapter as well which describes the overall idea of what a GA is.
 6. Instead of talking about Discrete-Event Simulation first, mention the Deployment Scenario first. "In this topology, I will implement my algorithm" give a high level approach of your research method. -> then show your simulation topology (not map) diagram, reminding the user of how LoRa is laid out, but say "im going to be focusing on modifying _this_ section of the LORa stack" and point to the MAC layer.
+7. The genetic algorithm is based on Data. You must present how many possible combinations of TPSs there are. Maybe in the TPS description section, have a chart or a table or something describing how many possible combos there are. For each parameter (say, SF), you must give not only the range of data, but the steps as well. There are 6 discrete SFs available, but this has to be described.
+8. Add a section on how we're collecting data, and what kind of outputs we expect. Use charts or whatever. Right now its a big list and it sucks.
 
 ## Findings
 1. Use the word "Scenario" to describe different simulation runs. Show their parameters.
