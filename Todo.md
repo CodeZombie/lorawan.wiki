@@ -42,6 +42,10 @@
 :trident: = Cosmetic improvements.
 
 ## General
+0. 🔱 The "Table/Figure 1.4" things should be bold.
+0. 🔱 Dont jump into a subsection without going into a section first. In 3.0.1 should not happen, it  should be 3.1.1 first.
+0. 🔱 Headings of table columns should be bold.
+0. Shorten descriptions/titles under figures.
 0 🔱 Ensure Definitions which have short-hand are all styled consistently and look correct. Add more definitions if need be?
 1. :trident: Ensure tables are facing the right direction. A table with lots of columns should probably be rotated and turned into a lot of rows.
 2. :trident: Ensure variable names are consistent across the entire paper.
@@ -53,6 +57,8 @@
 8. :bangbang: Go through the example thesis paper and other notes on Slate and take notes on what he did that you didn't. And then do them.
 
 ## Introduction
+0: Move Definitions to the Introduction. Put it before problem statement.
+0: :trident: Remove all definitions that someone should already be familiar with if they're a network dev. However, you should define PRR and PER specifically, because there is a distinction wrt reTransmission vs Packet : error
 0. :trident: Make sure this section is bulletproof - it'll be the most heavily scrutinized.
 1. :trident: Go through it again and ensure there is no future-tense language.
 2. :bangbang: **Add the ""Topology"" graph, giving a high level overview of how LoRa works so anyone unfamiliar with the tech can get a basic understanding.**
@@ -64,9 +70,13 @@
 3. :curly_loop: Add a section on Confirmed/unconfirmed traffic
 4. :bangbang: Add a visualization of the MAC packet structure in the ADR section as well as in the CONFIRMED/UNCONFIRMED TRAFFIC section.
 5. :bangbang: **A description of the current ADR method implemented in NS-3. This method is, from what I can tell, very standard. Find references to this in other literature.**
-6. :curly_loop: Add things from the actual Semtech LoRa spec to the lit review. 
+6. :curly_loop: Add things from the actual Semtech LoRa spec to the lit review.
+7. :curly_loop: DESCRIBE EUROPEAN FORMAT LORA SOMEWHERE IN THE LIT REVIEW AND PUT FIGURES IN THE METHODOLOGY.
+ 
 
 ## Methodology
+0: ‼️ Talk about testing as if we're talking about hardware. Talk about simulation stuff last.
+0: ‼️ Get rid of the word "Layer" in application layer - you're not modifying the app layer, you're just making application.
 0. :bangbang: **The intro of the methodology should focus on how we're going to confirm the thesis statement. Talk about what you're about to do in respect to this. Then talk about the organization of the methodology section.(Aka a "story" of what you're going to do, so the reader knows what they're about to start reading). Really go hard on explaining what's up - as if the reader has no idea what your plan is so far (Im making a GA based optimizer, high level how it works, what i want it to do, etc).**
 1. :bangbang: **Mention packet size for each uplink in a table somewhere.**
 2. :bangbang: **Discuss how we're collecting energy data. We talked about the calculation in the Lit review, but we need to mention how we're calculating it in NS3 and collating the data.**
