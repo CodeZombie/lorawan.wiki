@@ -42,6 +42,7 @@
 :trident: = Cosmetic improvements.
 
 ## General
+0. 🔱 The descriptions for figures should be one sentence max. Very short. The context should be in the preceding paragraphs.
 0. 🔱 The "Table/Figure 1.4" things should be bold.
 0. 🔱 Dont jump into a subsection without going into a section first. In 3.0.1 should not happen, it  should be 3.1.1 first.
 0. 🔱 Headings of table columns should be bold.
@@ -57,8 +58,9 @@
 8. :bangbang: Go through the example thesis paper and other notes on Slate and take notes on what he did that you didn't. And then do them.
 
 ## Introduction
-0: Move Definitions to the Introduction. Put it before problem statement.
-0: :trident: Remove all definitions that someone should already be familiar with if they're a network dev. However, you should define PRR and PER specifically, because there is a distinction wrt reTransmission vs Packet : error
+0. :trident: Move Definitions to the Introduction. Put it before problem statement.
+0. :trident: Add genetic algo terms to definitions (you dont need to define Mutation, etc, but like Cost/Fitness you should mention)
+0. :trident: Remove all definitions that someone should already be familiar with if they're a network dev. However, you should define PRR and PER spcifically, because there is a distinction wrt reTransmission vs Packet : error
 0. :trident: Make sure this section is bulletproof - it'll be the most heavily scrutinized.
 1. :trident: Go through it again and ensure there is no future-tense language.
 2. :bangbang: **Add the ""Topology"" graph, giving a high level overview of how LoRa works so anyone unfamiliar with the tech can get a basic understanding.**
