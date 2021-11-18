@@ -42,6 +42,7 @@
 :trident: = Cosmetic improvements.
 
 ## General
+0. ⚜️ Your tables vary wildly in size. Fix this pls.
 0. 🔱 The descriptions for figures should be one sentence max. Very short. The context should be in the preceding paragraphs.
 0. 🔱 The "Table/Figure 1.4" things should be bold.
 0. 🔱 Dont jump into a subsection without going into a section first. In 3.0.1 should not happen, it  should be 3.1.1 first.
@@ -77,8 +78,9 @@
  
 
 ## Methodology
-0: ‼️ Talk about testing as if we're talking about hardware. Talk about simulation stuff last.
-0: ‼️ Get rid of the word "Layer" in application layer - you're not modifying the app layer, you're just making application.
+0. ‼️ Move ALL standard info out of the Methodology. You do not describe how something that already exists works ever. Only what modifications you made to a thing. 
+0. ‼️ Talk about testing as if we're talking about hardware. Talk about simulation stuff last.
+0. ‼️ Get rid of the word "Layer" in application layer - you're not modifying the app layer, you're just making application.
 0. :bangbang: **The intro of the methodology should focus on how we're going to confirm the thesis statement. Talk about what you're about to do in respect to this. Then talk about the organization of the methodology section.(Aka a "story" of what you're going to do, so the reader knows what they're about to start reading). Really go hard on explaining what's up - as if the reader has no idea what your plan is so far (Im making a GA based optimizer, high level how it works, what i want it to do, etc).**
 1. :bangbang: **Mention packet size for each uplink in a table somewhere.**
 2. :bangbang: **Discuss how we're collecting energy data. We talked about the calculation in the Lit review, but we need to mention how we're calculating it in NS3 and collating the data.**
